@@ -1,0 +1,45 @@
+.home-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: center;
+  padding: 1rem;
+}
+
+.home-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: #ff6f61;
+}
+
+/* Search Form */
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.search-input {
+  padding: 0.8rem 1rem;
+  border: 2px solid #ff6f61;
+  border-radius: 8px;
+  width: 60%;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-btn {
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #e85b4f;
+}

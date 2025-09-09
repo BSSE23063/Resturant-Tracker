@@ -1,0 +1,78 @@
+/* ========================
+   Buttons
+======================== */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+button {
+  flex: 1;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* ✅ Visited Button */
+button.visited-btn {
+  background: linear-gradient(135deg, #ffcc00, #ff9900);
+  color: #000;
+  box-shadow: 0 4px 8px rgba(255, 153, 0, 0.4);
+}
+button.visited-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(255, 153, 0, 0.6);
+}
+button.visited-btn:active {
+  transform: scale(0.95);
+}
+
+/* ✅ Favourites Button */
+button.fav-btn {
+  background: linear-gradient(135deg, #ff6b6b, #ff3b3b);
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(255, 59, 59, 0.4);
+}
+button.fav-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(255, 59, 59, 0.6);
+}
+button.fav-btn:active {
+  transform: scale(0.95);
+}
+
+/* ========================
+   Restaurant Cards
+======================== */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  color: #ff3b3b;
+  margin-bottom: 10px;
+}
+
+.card-img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin: 10px 0;
+}
